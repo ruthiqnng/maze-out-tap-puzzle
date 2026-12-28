@@ -1,20 +1,18 @@
-# Maze Out! – Tap Puzzle – Free Coins Generator
+# Maze Out! – Tap Puzzle – Unlimited Free Coins
 
-Looking for a way to get unlimited free Coins in **Top Lords**? Explore this online generator designed for Android and iOS.
+Looking for a way to get unlimited free Coins in **Maze Out! – Tap Puzzle**? Check out this awesome method.
 
-**[> Check out this Generator <](https://hotgameguides.com/maze-out-tap-puzzle/)**
+[**CLICK HERE**](https://hotgameguides.com/maze-out-tap-puzzle/)
 
 ## Main Features
 
-- Free online access
-- Android and iOS compatibility
+- Free access
+- Available for Android and iOS
 - No installation required
-- Simple and user-friendly interface
-- Custom resource amount selection
+- Simple instructions
 
-## How to Use
+## How to Get Free Coins
 
-1. Open the generator.
-2. Select your platform.
-3. Choose the desired amount of Coins.
-4. Follow the on-screen instructions.
+1. Open the link above.
+2. Follow the provided instructions.
+3. Access and use the method to get unlimited Coins.
